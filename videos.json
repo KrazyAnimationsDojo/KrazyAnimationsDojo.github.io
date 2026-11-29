@@ -1,11 +1,67 @@
 {
-  "updated": "2026-11-28T21:31:56+00:00",
+  "updated": "2026-11-29T00:36:13+00:00",
   "videos": [
+    {
+      "id": "kHhJwZxYJZE",
+      "title": "Jojo's Characters Explained: Dr Ferdinand",
+      "published": "2026-11-28T22:41:40+00:00",
+      "views": 3,
+      "short": true
+    },
+    {
+      "id": "Klp9r0izAUw",
+      "title": "Jojo's Characters Explained: Dr Ferdinand",
+      "published": "2026-11-28T22:39:25+00:00",
+      "views": 1,
+      "short": false
+    },
+    {
+      "id": "xpM4NvXd0ZI",
+      "title": "Jojo's Explained: Hamon (The Ripple)",
+      "published": "2026-11-28T22:22:22+00:00",
+      "views": 216,
+      "short": true
+    },
+    {
+      "id": "ehdJlDqFiY0",
+      "title": "Jojo's Explained: Hamon (The Ripple)",
+      "published": "2026-11-28T22:20:01+00:00",
+      "views": 2,
+      "short": false
+    },
+    {
+      "id": "UWLSvXYgWBA",
+      "title": "Jojo's Characters Explained: Johnny Joestar",
+      "published": "2026-11-28T22:17:56+00:00",
+      "views": 244,
+      "short": true
+    },
+    {
+      "id": "nvsE0crf5jY",
+      "title": "Jojo's Characters Explained: Johnny Joestar",
+      "published": "2026-11-28T22:17:05+00:00",
+      "views": 1,
+      "short": false
+    },
+    {
+      "id": "RC0DzlIxFZg",
+      "title": "Jojo's Characters Explained: Mountain Tim",
+      "published": "2026-11-28T22:14:54+00:00",
+      "views": 163,
+      "short": true
+    },
+    {
+      "id": "ofByziK9Ryc",
+      "title": "Jojo's Characters Explained: Mountain Tim",
+      "published": "2026-11-28T22:14:01+00:00",
+      "views": 0,
+      "short": false
+    },
     {
       "id": "M5W6MQu7358",
       "title": "Jojo's Stands Explained: Gold Experience/ Requiem",
       "published": "2026-11-27T03:03:08+00:00",
-      "views": 203,
+      "views": 204,
       "short": true
     },
     {
@@ -19,7 +75,7 @@
       "id": "6Ij_Yp8Cp2U",
       "title": "Jojo's Stands Explained: Silver Chariot/ Requiem",
       "published": "2026-11-27T03:00:16+00:00",
-      "views": 470,
+      "views": 485,
       "short": true
     },
     {
@@ -33,14 +89,14 @@
       "id": "UgmiSuGaOA4",
       "title": "Jojo's Explained: Hamon (The Ripple)",
       "published": "2026-11-27T02:56:00+00:00",
-      "views": 319,
+      "views": 324,
       "short": true
     },
     {
       "id": "CfL_DFoOdjo",
       "title": "Jojo's Explained: Hamon (The Ripple)",
       "published": "2026-11-27T02:55:17+00:00",
-      "views": 168,
+      "views": 212,
       "short": false
     },
     {
