@@ -1,11 +1,18 @@
 {
-  "updated": "2026-11-30T00:41:07+00:00",
+  "updated": "2026-11-30T03:54:35+00:00",
   "videos": [
+    {
+      "id": "LicRJSfwsmo",
+      "title": "The Insect War",
+      "published": "2026-11-30T01:34:38+00:00",
+      "views": 41,
+      "short": false
+    },
     {
       "id": "bjO7H8XZcUE",
       "title": "Jojo's Stands Explained: Hey Ya!",
       "published": "2026-11-29T21:05:57+00:00",
-      "views": 171,
+      "views": 220,
       "short": true
     },
     {
@@ -19,7 +26,7 @@
       "id": "kHhJwZxYJZE",
       "title": "Jojo's Characters Explained: Dr Ferdinand",
       "published": "2026-11-28T22:41:40+00:00",
-      "views": 57,
+      "views": 76,
       "short": true
     },
     {
@@ -33,7 +40,7 @@
       "id": "xpM4NvXd0ZI",
       "title": "Jojo's Explained: Hamon (The Ripple)",
       "published": "2026-11-28T22:22:22+00:00",
-      "views": 834,
+      "views": 878,
       "short": true
     },
     {
@@ -47,49 +54,49 @@
       "id": "UWLSvXYgWBA",
       "title": "Jojo's Characters Explained: Johnny Joestar",
       "published": "2026-11-28T22:17:56+00:00",
-      "views": 843,
+      "views": 846,
       "short": true
     },
     {
       "id": "nvsE0crf5jY",
       "title": "Jojo's Characters Explained: Johnny Joestar",
       "published": "2026-11-28T22:17:05+00:00",
-      "views": 58,
+      "views": 60,
       "short": false
     },
     {
       "id": "RC0DzlIxFZg",
       "title": "Jojo's Characters Explained: Mountain Tim",
       "published": "2026-11-28T22:14:54+00:00",
-      "views": 933,
+      "views": 934,
       "short": true
     },
     {
       "id": "ofByziK9Ryc",
       "title": "Jojo's Characters Explained: Mountain Tim",
       "published": "2026-11-28T22:14:01+00:00",
-      "views": 49,
+      "views": 55,
       "short": false
     },
     {
       "id": "M5W6MQu7358",
       "title": "Jojo's Stands Explained: Gold Experience/ Requiem",
       "published": "2026-11-27T03:03:08+00:00",
-      "views": 217,
+      "views": 221,
       "short": true
     },
     {
       "id": "PraxzXGmlwM",
       "title": "Jojo's Stands Explained: Gold Experience/ Requiem",
       "published": "2026-11-27T03:02:20+00:00",
-      "views": 4,
+      "views": 3,
       "short": false
     },
     {
       "id": "6Ij_Yp8Cp2U",
       "title": "Jojo's Stands Explained: Silver Chariot/ Requiem",
       "published": "2026-11-27T03:00:16+00:00",
-      "views": 539,
+      "views": 544,
       "short": true
     },
     {
