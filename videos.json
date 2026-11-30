@@ -1,11 +1,18 @@
 {
-  "updated": "2026-11-30T07:06:36+00:00",
+  "updated": "2026-11-30T10:06:26+00:00",
   "videos": [
+    {
+      "id": "pngdlJhm72A",
+      "title": "The Last War",
+      "published": "2026-11-30T09:43:12+00:00",
+      "views": 2,
+      "short": false
+    },
     {
       "id": "LicRJSfwsmo",
       "title": "The Insect War",
       "published": "2026-11-30T01:34:38+00:00",
-      "views": 41,
+      "views": 56,
       "short": false
     },
     {
@@ -26,7 +33,7 @@
       "id": "kHhJwZxYJZE",
       "title": "Jojo's Characters Explained: Dr Ferdinand",
       "published": "2026-11-28T22:41:40+00:00",
-      "views": 83,
+      "views": 86,
       "short": true
     },
     {
@@ -40,7 +47,7 @@
       "id": "xpM4NvXd0ZI",
       "title": "Jojo's Explained: Hamon (The Ripple)",
       "published": "2026-11-28T22:22:22+00:00",
-      "views": 893,
+      "views": 913,
       "short": true
     },
     {
@@ -54,21 +61,21 @@
       "id": "UWLSvXYgWBA",
       "title": "Jojo's Characters Explained: Johnny Joestar",
       "published": "2026-11-28T22:17:56+00:00",
-      "views": 847,
+      "views": 884,
       "short": true
     },
     {
       "id": "nvsE0crf5jY",
       "title": "Jojo's Characters Explained: Johnny Joestar",
       "published": "2026-11-28T22:17:05+00:00",
-      "views": 63,
+      "views": 67,
       "short": false
     },
     {
       "id": "RC0DzlIxFZg",
       "title": "Jojo's Characters Explained: Mountain Tim",
       "published": "2026-11-28T22:14:54+00:00",
-      "views": 939,
+      "views": 945,
       "short": true
     },
     {
@@ -82,7 +89,7 @@
       "id": "M5W6MQu7358",
       "title": "Jojo's Stands Explained: Gold Experience/ Requiem",
       "published": "2026-11-27T03:03:08+00:00",
-      "views": 221,
+      "views": 222,
       "short": true
     },
     {
@@ -96,7 +103,7 @@
       "id": "6Ij_Yp8Cp2U",
       "title": "Jojo's Stands Explained: Silver Chariot/ Requiem",
       "published": "2026-11-27T03:00:16+00:00",
-      "views": 544,
+      "views": 551,
       "short": true
     },
     {
