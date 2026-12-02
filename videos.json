@@ -1,46 +1,53 @@
 {
-  "updated": "2026-12-01T22:29:28+00:00",
+  "updated": "2026-12-02T01:29:36+00:00",
   "videos": [
+    {
+      "id": "zbYEPT3Vlbw",
+      "title": "Jojo's Characters Explained: Mikitaka Hazekura",
+      "published": "2026-12-01T22:47:33+00:00",
+      "views": 119,
+      "short": true
+    },
     {
       "id": "MdRl4bxTTYU",
       "title": "Jojo's Characters Explained: Mikitaka Hazekura",
       "published": "2026-11-30T21:21:21+00:00",
-      "views": 22,
+      "views": 24,
       "short": false
     },
     {
       "id": "KT3iC0bGT9Y",
       "title": "Jojo's Stands Explained: The World Over Heaven",
       "published": "2026-11-30T21:19:16+00:00",
-      "views": 165,
+      "views": 204,
       "short": false
     },
     {
       "id": "BOLaY-UwHmI",
       "title": "Jojo's Stands Explained: The World Over Heaven",
       "published": "2026-11-30T21:18:03+00:00",
-      "views": 58,
+      "views": 105,
       "short": true
     },
     {
       "id": "7k7q9iczvlw",
       "title": "Jojo's Stands Explained: The World",
       "published": "2026-11-30T21:12:08+00:00",
-      "views": 102,
+      "views": 105,
       "short": true
     },
     {
       "id": "f1zvcjfEaPs",
       "title": "Jojo's Stands Explained: The World",
       "published": "2026-11-30T21:09:50+00:00",
-      "views": 38,
+      "views": 44,
       "short": false
     },
     {
       "id": "yp31nDnhnyg",
       "title": "GTA V vs GTA VI Trailer!!",
       "published": "2026-11-30T20:59:17+00:00",
-      "views": 975,
+      "views": 977,
       "short": true
     },
     {
@@ -68,28 +75,28 @@
       "id": "bjO7H8XZcUE",
       "title": "Jojo's Stands Explained: Hey Ya!",
       "published": "2026-11-29T21:05:57+00:00",
-      "views": 389,
+      "views": 394,
       "short": true
     },
     {
       "id": "bsWufQXcmew",
       "title": "Jojo's Stands Explained: Hey Ya!",
       "published": "2026-11-29T21:04:22+00:00",
-      "views": 239,
+      "views": 258,
       "short": false
     },
     {
       "id": "kHhJwZxYJZE",
       "title": "Jojo's Characters Explained: Dr Ferdinand",
       "published": "2026-11-28T22:41:40+00:00",
-      "views": 103,
+      "views": 105,
       "short": true
     },
     {
       "id": "Klp9r0izAUw",
       "title": "Jojo's Characters Explained: Dr Ferdinand",
       "published": "2026-11-28T22:39:25+00:00",
-      "views": 18,
+      "views": 17,
       "short": false
     },
     {
