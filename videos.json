@@ -1,32 +1,67 @@
 {
-  "updated": "2026-12-07T03:55:09+00:00",
+  "updated": "2026-12-07T07:09:57+00:00",
   "videos": [
+    {
+      "id": "QBaNlhCR8eo",
+      "title": "Jojo's Stands Explained: Crazy Diamond",
+      "published": "2026-12-07T05:18:57+00:00",
+      "views": 68,
+      "short": true
+    },
+    {
+      "id": "8TR76q79dKc",
+      "title": "Jojo's Stands Explained: The Hand",
+      "published": "2026-12-07T04:41:09+00:00",
+      "views": 110,
+      "short": true
+    },
+    {
+      "id": "R6AzDnAan5Q",
+      "title": "Jojo's Stands Explained: Lil Bomber",
+      "published": "2026-12-07T04:40:02+00:00",
+      "views": 28,
+      "short": true
+    },
+    {
+      "id": "45gGvpEQGHA",
+      "title": "Jojo's Stands Explained: Lil Bomber",
+      "published": "2026-12-07T04:19:05+00:00",
+      "views": 2,
+      "short": false
+    },
+    {
+      "id": "q_1UkpaG7eU",
+      "title": "Jojo's Stands Explained: The Hand",
+      "published": "2026-12-07T04:09:28+00:00",
+      "views": 0,
+      "short": false
+    },
     {
       "id": "yAGa2rmHgxg",
       "title": "Jojo's Stands Explained: Crazy Diamond",
       "published": "2026-12-06T22:23:41+00:00",
-      "views": 3,
+      "views": 4,
       "short": false
     },
     {
       "id": "dnddScioGzk",
       "title": "Jojo's Stands Explained: Death 13",
       "published": "2026-12-05T23:53:06+00:00",
-      "views": 359,
+      "views": 481,
       "short": true
     },
     {
       "id": "5RZPskG09UM",
       "title": "Jojo's Stands Explained: Death 13",
       "published": "2026-12-05T23:50:18+00:00",
-      "views": 27,
+      "views": 33,
       "short": false
     },
     {
       "id": "VPlStFebGlc",
       "title": "Jojo's Stands Explained: Beach Boy",
       "published": "2026-12-05T23:38:57+00:00",
-      "views": 1185,
+      "views": 1187,
       "short": true
     },
     {
@@ -40,7 +75,7 @@
       "id": "5ArSPW9YL14",
       "title": "Warhammer40K. Chapters Explained",
       "published": "2026-12-05T20:48:52+00:00",
-      "views": 976,
+      "views": 978,
       "short": true
     },
     {
@@ -61,7 +96,7 @@
       "id": "KT3iC0bGT9Y",
       "title": "Jojo's Stands Explained: The World Over Heaven",
       "published": "2026-11-30T21:19:16+00:00",
-      "views": 505,
+      "views": 507,
       "short": false
     },
     {
