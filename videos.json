@@ -1,81 +1,109 @@
 {
-  "updated": "2026-12-07T21:47:21+00:00",
+  "updated": "2026-12-08T00:47:52+00:00",
   "videos": [
+    {
+      "id": "j-VJuqltBmE",
+      "title": "Pick a Planet (Part 1)",
+      "published": "2026-12-08T00:37:43+00:00",
+      "views": 0,
+      "short": true
+    },
+    {
+      "id": "I5S1NQXjeh4",
+      "title": "Jojo's Characters Explained: Hot Pants",
+      "published": "2026-12-08T00:06:30+00:00",
+      "views": 0,
+      "short": false
+    },
+    {
+      "id": "GL3F56xdanw",
+      "title": "Jojo's Characters Explained: Hot Pants",
+      "published": "2026-12-08T00:05:30+00:00",
+      "views": 2,
+      "short": true
+    },
+    {
+      "id": "nnWV2QnUul0",
+      "title": "Pick a Planet. (Part 1)",
+      "published": "2026-12-08T00:00:13+00:00",
+      "views": 0,
+      "short": false
+    },
     {
       "id": "QBaNlhCR8eo",
       "title": "Jojo's Stands Explained: Crazy Diamond",
       "published": "2026-12-07T05:18:57+00:00",
-      "views": 521,
+      "views": 596,
       "short": true
     },
     {
       "id": "8TR76q79dKc",
       "title": "Jojo's Stands Explained: The Hand",
       "published": "2026-12-07T04:41:09+00:00",
-      "views": 988,
+      "views": 1004,
       "short": true
     },
     {
       "id": "R6AzDnAan5Q",
       "title": "Jojo's Stands Explained: Lil Bomber",
       "published": "2026-12-07T04:40:02+00:00",
-      "views": 218,
+      "views": 279,
       "short": true
     },
     {
       "id": "45gGvpEQGHA",
       "title": "Jojo's Stands Explained: Lil Bomber",
       "published": "2026-12-07T04:19:05+00:00",
-      "views": 8,
+      "views": 12,
       "short": false
     },
     {
       "id": "q_1UkpaG7eU",
       "title": "Jojo's Stands Explained: The Hand",
       "published": "2026-12-07T04:09:28+00:00",
-      "views": 14,
+      "views": 17,
       "short": false
     },
     {
       "id": "yAGa2rmHgxg",
       "title": "Jojo's Stands Explained: Crazy Diamond",
       "published": "2026-12-06T22:23:41+00:00",
-      "views": 44,
+      "views": 59,
       "short": false
     },
     {
       "id": "dnddScioGzk",
       "title": "Jojo's Stands Explained: Death 13",
       "published": "2026-12-05T23:53:06+00:00",
-      "views": 842,
+      "views": 914,
       "short": true
     },
     {
       "id": "5RZPskG09UM",
       "title": "Jojo's Stands Explained: Death 13",
       "published": "2026-12-05T23:50:18+00:00",
-      "views": 55,
+      "views": 60,
       "short": false
     },
     {
       "id": "VPlStFebGlc",
       "title": "Jojo's Stands Explained: Beach Boy",
       "published": "2026-12-05T23:38:57+00:00",
-      "views": 1202,
+      "views": 1203,
       "short": true
     },
     {
       "id": "_U9jdfriIdY",
       "title": "Jojo's Stands Explained: Beach Boy",
       "published": "2026-12-05T23:38:04+00:00",
-      "views": 125,
+      "views": 137,
       "short": false
     },
     {
       "id": "5ArSPW9YL14",
       "title": "Warhammer40K. Chapters Explained",
       "published": "2026-12-05T20:48:52+00:00",
-      "views": 1058,
+      "views": 1060,
       "short": true
     },
     {
