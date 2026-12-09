@@ -1,53 +1,67 @@
 {
-  "updated": "2026-12-09T18:48:30+00:00",
+  "updated": "2026-12-09T21:55:28+00:00",
   "videos": [
+    {
+      "id": "8zYoZZJyLn4",
+      "title": "You're fired. Find a new planet to call home.",
+      "published": "2026-12-09T20:38:57+00:00",
+      "views": 2,
+      "short": true
+    },
+    {
+      "id": "yEv1Fc_fUe0",
+      "title": "You've been fired. Find a new planet to call home.",
+      "published": "2026-12-09T20:38:10+00:00",
+      "views": 0,
+      "short": false
+    },
     {
       "id": "f7KV1WWd2WM",
       "title": "You've been forced off by space pirates. Find a new home",
       "published": "2026-12-09T09:44:54+00:00",
-      "views": 885,
+      "views": 889,
       "short": true
     },
     {
       "id": "qe0-W97_2M0",
       "title": "You've been forced off by space pirates. Find a new home",
       "published": "2026-12-09T09:42:32+00:00",
-      "views": 10,
+      "views": 15,
       "short": false
     },
     {
       "id": "NMi7e5feUVU",
       "title": "Your ship was destroyed. Find a new home.",
       "published": "2026-12-09T09:40:20+00:00",
-      "views": 962,
+      "views": 969,
       "short": true
     },
     {
       "id": "K7TF3hGQlg4",
       "title": "You ship was destroyed. Find a new home.",
       "published": "2026-12-09T09:38:08+00:00",
-      "views": 7,
+      "views": 10,
       "short": false
     },
     {
       "id": "2NoWMeUK354",
       "title": "Jojo's Stands Explained: 200 Balloons",
       "published": "2026-12-09T07:23:44+00:00",
-      "views": 461,
+      "views": 524,
       "short": true
     },
     {
       "id": "SdZjzGMYRVo",
       "title": "Jojo's Stands Explained: 200 Ballons",
       "published": "2026-12-09T07:22:48+00:00",
-      "views": 11,
+      "views": 33,
       "short": false
     },
     {
       "id": "QHbmaSFptJ4",
       "title": "Your planet is dying. Find a new one to call home",
       "published": "2026-12-08T04:38:02+00:00",
-      "views": 693,
+      "views": 696,
       "short": true
     },
     {
@@ -61,7 +75,7 @@
       "id": "j-VJuqltBmE",
       "title": "Your ship is exploding. Pick a planet to land on.",
       "published": "2026-12-08T00:37:43+00:00",
-      "views": 1266,
+      "views": 1267,
       "short": true
     },
     {
@@ -75,7 +89,7 @@
       "id": "GL3F56xdanw",
       "title": "Jojo's Characters Explained: Hot Pants",
       "published": "2026-12-08T00:05:30+00:00",
-      "views": 961,
+      "views": 959,
       "short": true
     },
     {
