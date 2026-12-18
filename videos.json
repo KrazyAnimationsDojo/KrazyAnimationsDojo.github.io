@@ -1,25 +1,32 @@
 {
-  "updated": "2026-12-18T03:32:17+00:00",
+  "updated": "2026-12-18T09:33:43+00:00",
   "videos": [
+    {
+      "id": "8J0Yb9zvWlI",
+      "title": "Apex | T-rex VS Hunters",
+      "published": "2026-12-18T09:01:28+00:00",
+      "views": 1,
+      "short": false
+    },
     {
       "id": "ae0WNk2f8gk",
       "title": "Jojo's Stands Explained: Notorious B.I.G",
       "published": "2026-12-17T07:44:45+00:00",
-      "views": 268,
+      "views": 339,
       "short": true
     },
     {
       "id": "JHFx2e3C9UM",
       "title": "Jojo's Stands Explained: Notorious B.I.G",
       "published": "2026-12-17T07:42:54+00:00",
-      "views": 22,
+      "views": 35,
       "short": false
     },
     {
       "id": "zBvTGMO2yRI",
       "title": "Orrin VS Vorragh, the Lantern-Eater",
       "published": "2026-12-17T04:38:59+00:00",
-      "views": 11,
+      "views": 20,
       "short": false
     },
     {
@@ -33,7 +40,7 @@
       "id": "XPBDQmz4AQk",
       "title": "You're friend pressed the wrong button. Find a new planet to call home.",
       "published": "2026-12-11T20:06:24+00:00",
-      "views": 1115,
+      "views": 1116,
       "short": true
     },
     {
